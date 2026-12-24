@@ -19,7 +19,7 @@
 ## 文档导航
 
 - `docs/agent-workflow.md`：Agent 协作规则、plan/state 详细规则。通常无需读取，只有用户要求看协作规则、整体方案、当前进度，或需要创建/更新 `plan.md`、`state.md` 时读取。
-- `docs/git-workflow.md`：Git 分支、worktree、提交、合并和多 Agent 并行开发规则。
+- `docs/git-workflow.md`：Git 分支、worktree、提交、PR 分级与审查、合并和多 Agent 并行开发规则。
 
 文档导航维护规则：
 
