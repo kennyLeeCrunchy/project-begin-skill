@@ -71,7 +71,7 @@ Do not report success until all checks pass:
 - Existing project-specific constraints are preserved.
 - The workflow does not treat small requirements, config tweaks, bugfixes, or documentation edits as plan-update triggers.
 - Entrypoints and Git workflows preserve developer control of Issue/PR publication, merges, and published history: merges happen only on an explicit developer request, and no completion step implies permission for these actions.
-- The Git workflow requires every PR linked to Issues to list all associated Issue numbers at the end of its title.
+- The Git workflow requires commit and PR titles linked to Issues to end with an explicit issue tag (e.g., `(issue #N)`, following the template's separator convention for multiple issues), regardless of whether the change goes through a PR, leaving the trailing `(#N)` PR number to be added automatically on merge.
 - The Git workflow includes the template's PR sizing labels, counting rules, split criteria and review guidance, preserving existing project-specific thresholds.
 - The final report lists files created, merged, or left unchanged.
 
